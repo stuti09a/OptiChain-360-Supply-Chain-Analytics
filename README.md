@@ -33,3 +33,5 @@ Project Files & How to Run
 • step4_abc_analysis.py – Runs ABC classification using Pandas/NumPy and exports optichain_final.csv.
 • OptiChain_360.pbix – The final Power BI dashboard file.
 To run this locally, download the DataCo Smart Supply Chain Dataset from Kaggle, place it in the project folder, and run step2 through step4 in order before refreshing the .pbix file.
+
+Future Production Architecture (Scaling to Cloud PostgreSQL & Star Schema)
